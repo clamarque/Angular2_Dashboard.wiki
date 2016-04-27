@@ -2,11 +2,11 @@ Welcome to the Angular2_Dashboard wiki!
 
 ##Install NodeJS & NPM
 
-> Then, you'll create a new directory, and use npm init for create our package.json in this new empty directory.
+> Then, you'll create a new directory, and use `npm init` for create our package.json in this new empty directory.
 
 ##Install TypeScript
 
-`npm install -g typescript`
+`npm install -g typescript` (--save-dev is optional)
 
 > Then, initialize the file 'tsconfig.json' that stores compiler options 'typescript' and to guide the TypeScript compiler.
 
