@@ -37,7 +37,7 @@ Then, install Typings (Typings is the simple way to manage and install TypeScrip
  
  This typings tool command installs the d.ts files that we identify in a typings.json.
  
- We can also run the typings tool ourselves with
+ We can also run the typings tool ourselves with (need create a file typings.json for that)
  
  `typings list`
  
