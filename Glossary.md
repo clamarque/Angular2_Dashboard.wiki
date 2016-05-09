@@ -18,13 +18,18 @@
 
 * **ElementRef** - représente l'élément HTML courant de notre composant
 
-# R
-
-
-* **ROUTER_DIRECTIVES** - RouterLink, RouterOutlet
 
 # P
 
 * **PLATFORM_DIRECTIVES** - Créer un jeton qui peut être fourni lors de l'amorçage d'une application pour faire un tableau de directives disponibles dans toutes les composantes de la demande.
 
 * **PLATFORM_PIPES** - créer un jeton qui peut être fourni lors de l'amorçage d'une application pour faire un tableau de tuyaux disponibles dans tous les composants de l'application.
+
+
+# R
+
+
+* **ROUTER_DIRECTIVES** - RouterLink, RouterOutlet
+
+# S
+* **SourceMap** - dictionnaire de code source, c'est-à-dire des fichiers assurant le lien entre le code ES5 généré et le code TS originel
